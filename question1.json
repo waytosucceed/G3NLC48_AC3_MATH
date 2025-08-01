@@ -1,0 +1,92 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "<div style='display:flex'><div style='width:60%'>Ruby wrote: “I went to the beach super early in the morning at 8:00.”<br> What time is it?</div><div style='width:40%'><img width='70%' src='./question/36.png'></div</div>",
+    "options": ["8:00 A.M.", "8:00 P.M."],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q2",
+    "question": "<div style='display:flex'><div style='width:60%'>Jack wrote about a picnic in the afternoon and noted 2:00.<br> What time is it?</div><div style='width:40%'><img width='70%' src='./question/37.png'></div</div>",
+    "options": ["2:00 A.M.", "2:00 P.M."],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q3",
+    "question": "<div style='display:flex'><div style='width:60%'>Matilda wrote about eating an apple one afternoon and wrote 3:00.<br> What time is it?</div><div style='width:40%'><img width='70%' src='./question/38.png'></div</div>",
+    "options": ["3:00 A.M.", "3:00 P.M."],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q4",
+    "question": "<div style='display:flex'><div style='width:60%'>Ruby remembered walking to school in the morning and noted 10:30.<br> What time is it?</div><div style='width:40%'><img width='50%' src='./question/39.png'></div</div>",
+    "options": ["10:30 A.M.", "10:30 P.M."],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q5",
+    "question": "<div style='display:flex'><div style='width:60%'>Jack wrote about playing outside in the snow one morning and wrote 8:30.<br> What time is it?</div><div style='width:40%'><img width='70%' src='./question/41.png'></div</div>",
+    "options": ["8:30 A.M.", "8:30 P.M."],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q6",
+    "question": "<div style='display:flex'><div style='width:60%'>Matilda wrote about driving home with parents in the evening and noted 5:30<br> What time is it?</div><div style='width:40%'><img width='70%' src='./question/42.png'></div</div>",
+    "options": ["5:30 A.M.", "5:30 P.M."],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q7",
+    "question": "<div style='display:flex'><div style='width:60%'>Ruby wrote about visiting a circus in the afternoon and noted 4:00.<br> What time is it?</div><div style='width:40%'><img width='70%' src='./question/43.png'></div</div>",
+    "options": ["4:00 A.M.", "4:00 P.M."],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q8",
+    "question": "<div style='display:flex'><div style='width:60%'>Jack wrote about his teacher saying good morning as class began and noted 9:00.<br> What time is it?</div><div style='width:40%'><img width='70%' src='./question/44.png'></div</div>",
+    "options": ["9:00 A.M.", "9:00 P.M."],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q9",
+    "question": "<div style='display:flex'><div style='width:60%'>Matilda wrote about riding her bike in the evening and noted 7:30.<br> What time is it?</div><div style='width:40%'><img width='70%' src='./question/45.png'></div</div>",
+    "options": ["7:30 A.M.", "7:30 P.M."],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q10",
+    "question": "<div style='display:flex'><div style='width:60%'>Ruby’s family went to see a movie in the afternoon, and she wrote 1:00.<br> What time is it?</div><div style='width:40%'><img width='70%' src='./question/46.png'></div</div>",
+    "options": ["1:00 A.M.", "1:00 P.M."],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q11",
+    "question": "<div style='display:flex'><div style='width:60%'>Jack wrote about walking his dog one morning and noted 7:30.<br> What time is it?</div><div style='width:40%'><img width='70%' src='./question/47.png'></div</div>",
+    "options": ["7:30 A.M.", "7:30 P.M."],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q12",
+    "question": "<div style='display:flex'><div style='width:60%'>Matilda wrote about flying a kite on a windy afternoon and wrote 2:30.<br> What time is it?</div><div style='width:40%'><img width='70%' src='./question/48.png'></div</div>",
+    "options": ["2:30 A.M.", "2:30 P.M."],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q13",
+    "question": "<div style='display:flex'><div style='width:60%'>Ruby wrote about relaxing at home one evening and noted 6:30.<br> What time is it?</div><div style='width:40%'><img width='70%' src='./question/49.png'></div</div>",
+    "options": ["6:30 A.M.", "6:30 P.M."],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q14",
+    "question": "<div style='display:flex'><div style='width:60%'>Jack’s alarm clock rang early in the morning, and he wrote 5:00.<br> What time is it?</div><div style='width:40%'><img width='50%' src='./question/50.png'></div</div>",
+    "options": ["5:00 A.M.", "5:00 P.M."],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q15",
+    "question": "<div style='display:flex'><div style='width:60%'>Jack went shopping with his mom in the morning and noted 9:30.<br> What time is it?</div><div style='width:40%'><img width='70%' src='./question/51.png'></div</div>",
+    "options": ["9:30 A.M.", "9:30 P.M."],
+    "correct": 0
+  }
+]
